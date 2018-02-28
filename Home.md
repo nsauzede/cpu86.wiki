@@ -10,4 +10,4 @@ An example of such system is the [Thomson TO16](https://fr.wikipedia.org/wiki/Th
 ## History
 1. Initially, I ported the original HT-Lab design to GadgetFactory's PapilioOne board (featuring Xilinx Spartan3e500 FPGA)
 2. Short after, I ported it further to then-newer GadgetFactory's PapilioDuo board (Xilinx Spartan6lx9)
-3. Long after, I ported it to Arrow's max1000 board (featuring an Altera Max10 FPGA)
+3. Long after, I ported it to Arrow's [max1000](max1000) board (featuring an Altera Max10 FPGA)

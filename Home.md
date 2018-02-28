@@ -5,7 +5,7 @@ This cpu86 repository is meant to experiment with HT-Lab's great [CPU86](http://
 
 ## Goal
 The ultimate goal is to be able to run a complete, stripped-down version of the original IBM Personal Computer "compatible" system, which means running theoretically unmodified DOS and software from the era
-An example of such system is the [Thomson TO16](https://fr.wikipedia.org/wiki/Thomson_TO16), running MS-DOS 3.21 and sporting an enhanced CGA graphics adapter (32kB VRAM)
+An example of such system is the [Thomson TO16](to16), running MS-DOS 3.21 and sporting an enhanced CGA graphics adapter (32kB VRAM)
 
 ## History
 1. Initially, I ported the original HT-Lab design to GadgetFactory's PapilioOne board (featuring Xilinx Spartan3e500 FPGA)
